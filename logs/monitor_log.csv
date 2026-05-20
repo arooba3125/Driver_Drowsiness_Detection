@@ -1,0 +1,274 @@
+timestamp,eye_label,eye_conf,yawn_label,yawn_conf,closed_frames,blink_count,risk,reasons
+2026-05-20 15:33:59,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:04,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:05,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:05,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:06,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:06,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:07,Starting...,0.0000,no yawn,0.5286,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:08,Starting...,0.0000,no yawn,0.6060,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:09,Starting...,0.0000,no yawn,0.6060,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:10,Starting...,0.0000,yawn,0.5225,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:11,Starting...,0.0000,yawn,0.5225,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:12,Starting...,0.0000,no yawn,0.6154,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:13,Starting...,0.0000,no yawn,0.5891,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:15,Starting...,0.0000,no yawn,0.7507,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:16,Starting...,0.0000,no yawn,0.6740,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:17,Starting...,0.0000,no yawn,0.5769,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:18,Starting...,0.0000,yawn,0.5194,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:20,Starting...,0.0000,yawn,0.5036,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:21,Starting...,0.0000,no yawn,0.7563,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:23,Starting...,0.0000,no yawn,0.7742,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:24,Starting...,0.0000,no yawn,0.6183,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:34:25,Starting...,0.0000,no yawn,0.6014,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:08,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:08,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:09,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:09,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:10,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:15,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:15,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:16,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:16,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:17,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:17,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:18,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:18,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:19,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:19,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:20,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:20,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:21,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:21,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:22,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:23,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:23,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:24,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:24,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:25,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:25,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:26,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:26,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:27,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:27,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:28,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:28,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:29,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:29,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:30,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:30,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:31,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:31,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:32,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:32,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:33,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:33,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:34,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:34,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:35,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:35,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:36,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:36,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:37,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:37,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:38,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:38,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:39,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:39,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:40,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:40,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:41,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:41,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:42,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:42,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:43,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:43,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:44,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:44,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:45,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:45,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:46,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:46,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:47,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:47,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:48,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:48,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:49,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:49,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:50,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:50,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:51,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:51,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:52,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:52,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:53,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:53,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:54,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:54,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:55,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:55,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:56,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:56,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:57,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:57,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:58,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:58,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:37:59,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:00,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:00,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:01,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:01,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:02,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:02,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:03,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:03,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:04,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:04,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:05,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:05,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:06,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:06,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:07,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:07,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:08,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:08,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:09,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:09,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:10,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:10,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:11,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:11,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:12,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:12,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:13,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:13,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:14,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:14,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:15,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:15,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:16,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:16,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:17,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:17,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:18,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:18,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:19,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:19,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:20,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:20,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:21,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:21,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:22,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:22,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:23,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:23,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:24,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:24,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:25,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:25,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:26,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:26,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:27,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:27,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:28,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:28,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:29,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:29,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:30,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:30,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:31,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:31,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:32,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:38:32,Starting...,0.0000,yawn,0.5556,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:12,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:13,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:13,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:14,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:14,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:15,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:15,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:16,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:16,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:17,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:17,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:18,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:18,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:19,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:19,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:20,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:20,Starting...,0.0000,Starting...,0.0000,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:25,Starting...,0.0000,no yawn,0.6055,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:27,Starting...,0.0000,no yawn,0.5136,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:27,Starting...,0.0000,no yawn,0.5136,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:29,Starting...,0.0000,no yawn,0.5843,0,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:35,Closed,0.9836,yawn,0.6470,1,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:38,Closed,0.9886,no yawn,0.8077,4,0,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:41,Closed,0.5560,no yawn,0.7673,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:44,Closed,0.5649,no yawn,0.7714,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:49,Closed,0.8950,yawn,0.5296,1,1,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:53,Closed,0.9712,no yawn,0.6798,4,1,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:55,Closed,0.9712,yawn,0.5882,7,1,LOW RISK,No drowsiness indicators
+2026-05-20 15:59:59,Closed,0.9950,no yawn,0.6559,10,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:04,Closed,0.9961,no yawn,0.5153,13,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:04,Closed,0.9961,no yawn,0.5153,22,1,HIGH RISK,Eyes closed for 22 frames
+2026-05-20 16:00:05,Closed,0.9961,no yawn,0.5153,39,1,HIGH RISK,Eyes closed for 39 frames
+2026-05-20 16:00:05,Closed,0.9961,no yawn,0.5153,60,1,HIGH RISK,Eyes closed for 60 frames
+2026-05-20 16:00:06,Closed,0.9961,no yawn,0.5153,89,1,HIGH RISK,Eyes closed for 89 frames
+2026-05-20 16:00:06,Closed,0.9961,no yawn,0.5153,106,1,HIGH RISK,Eyes closed for 106 frames
+2026-05-20 16:00:07,Closed,0.9961,no yawn,0.5153,132,1,HIGH RISK,Eyes closed for 132 frames
+2026-05-20 16:00:11,Closed,0.8840,yawn,0.5088,148,1,HIGH RISK,Eyes closed for 148 frames
+2026-05-20 16:00:11,Closed,0.8840,yawn,0.5088,167,1,HIGH RISK,Eyes closed for 167 frames
+2026-05-20 16:00:15,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:15,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:16,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:16,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:17,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:17,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:18,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:19,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:19,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:20,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:20,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:21,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:21,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:22,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:22,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:23,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:23,Closed,0.6265,no yawn,0.5638,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:28,Closed,0.9973,no yawn,0.7449,1,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:28,Closed,0.9973,no yawn,0.7449,16,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:29,Closed,0.9973,no yawn,0.7449,37,1,HIGH RISK,Eyes closed for 37 frames
+2026-05-20 16:00:29,Closed,0.9973,no yawn,0.7449,60,1,HIGH RISK,Eyes closed for 60 frames
+2026-05-20 16:00:30,Closed,0.9973,no yawn,0.7449,80,1,HIGH RISK,Eyes closed for 80 frames
+2026-05-20 16:00:30,Closed,0.9973,no yawn,0.7449,103,1,HIGH RISK,Eyes closed for 103 frames
+2026-05-20 16:00:31,Closed,0.9973,no yawn,0.7449,125,1,HIGH RISK,Eyes closed for 125 frames
+2026-05-20 16:00:31,Closed,0.9973,no yawn,0.7449,147,1,HIGH RISK,Eyes closed for 147 frames
+2026-05-20 16:00:32,Closed,0.9973,no yawn,0.7449,169,1,HIGH RISK,Eyes closed for 169 frames
+2026-05-20 16:00:32,Closed,0.9973,no yawn,0.7449,191,1,HIGH RISK,Eyes closed for 191 frames
+2026-05-20 16:00:33,Closed,0.9973,no yawn,0.7449,214,1,HIGH RISK,Eyes closed for 214 frames
+2026-05-20 16:00:33,Closed,0.9973,no yawn,0.7449,239,1,HIGH RISK,Eyes closed for 239 frames
+2026-05-20 16:00:34,Closed,0.9973,no yawn,0.7449,261,1,HIGH RISK,Eyes closed for 261 frames
+2026-05-20 16:00:34,Closed,0.9973,no yawn,0.7449,283,1,HIGH RISK,Eyes closed for 283 frames
+2026-05-20 16:00:35,Closed,0.9973,no yawn,0.7449,305,1,HIGH RISK,Eyes closed for 305 frames
+2026-05-20 16:00:35,Closed,0.9973,no yawn,0.7449,330,1,HIGH RISK,Eyes closed for 330 frames
+2026-05-20 16:00:36,Closed,0.9973,no yawn,0.7449,357,1,HIGH RISK,Eyes closed for 357 frames
+2026-05-20 16:00:36,Closed,0.9973,no yawn,0.7449,381,1,HIGH RISK,Eyes closed for 381 frames
+2026-05-20 16:00:37,Closed,0.9973,no yawn,0.7449,404,1,HIGH RISK,Eyes closed for 404 frames
+2026-05-20 16:00:37,Closed,0.9973,no yawn,0.7449,429,1,HIGH RISK,Eyes closed for 429 frames
+2026-05-20 16:00:38,Closed,0.9973,no yawn,0.7449,453,1,HIGH RISK,Eyes closed for 453 frames
+2026-05-20 16:00:38,Closed,0.9973,no yawn,0.7449,477,1,HIGH RISK,Eyes closed for 477 frames
+2026-05-20 16:00:39,Closed,0.9973,no yawn,0.7449,505,1,HIGH RISK,Eyes closed for 505 frames
+2026-05-20 16:00:43,Closed,0.9506,no yawn,0.7113,526,1,HIGH RISK,Eyes closed for 526 frames
+2026-05-20 16:00:45,Closed,0.9506,no yawn,0.7617,529,1,HIGH RISK,Eyes closed for 529 frames
+2026-05-20 16:00:45,Closed,0.9506,no yawn,0.7617,544,1,HIGH RISK,Eyes closed for 544 frames
+2026-05-20 16:00:46,Closed,0.9506,no yawn,0.7617,565,1,HIGH RISK,Eyes closed for 565 frames
+2026-05-20 16:00:46,Closed,0.9506,no yawn,0.7617,585,1,HIGH RISK,Eyes closed for 585 frames
+2026-05-20 16:00:48,Closed,0.9506,no yawn,0.5226,586,1,HIGH RISK,Eyes closed for 586 frames
+2026-05-20 16:00:49,Closed,0.9506,no yawn,0.6027,589,1,HIGH RISK,Eyes closed for 589 frames
+2026-05-20 16:00:51,Closed,0.9506,yawn,0.5703,592,1,HIGH RISK,Eyes closed for 592 frames
+2026-05-20 16:00:55,Closed,0.8200,no yawn,0.5214,595,1,HIGH RISK,Eyes closed for 595 frames
+2026-05-20 16:00:59,Closed,0.5635,no yawn,0.6511,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:00:59,Closed,0.5635,no yawn,0.6511,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:01:00,Closed,0.5635,no yawn,0.6511,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:01:00,Closed,0.5635,no yawn,0.6511,0,1,LOW RISK,No drowsiness indicators
+2026-05-20 16:01:01,Closed,0.5635,no yawn,0.6511,0,1,LOW RISK,No drowsiness indicators
